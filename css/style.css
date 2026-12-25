@@ -81,7 +81,7 @@ dialog button { position: absolute; width: 48px; height: 48px; padding: 0; borde
   .lists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .plan, .location, .contact { grid-template-columns: minmax(0, 1fr); }
   .plan { gap: 28px; }
-  .location iframe { height: 380px; }
+  .location iframe { height: 480px; }
 }
 @media (max-width: 640px) {
   .brand { font-size: 17px; }
