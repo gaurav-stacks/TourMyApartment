@@ -1,6 +1,6 @@
 :root { --ink: #17211f; --teal: #005f61; --yellow: #f4c34f; --rule: #d5dcda; --gutter: max(5vw, 16px); }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 132px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body { margin: 0; font: 17px/1.5 Figtree, system-ui, sans-serif; color: var(--ink); background: #fff; }
 img { display: block; max-width: 100%; }
 a { color: var(--teal); }
@@ -13,9 +13,7 @@ ul { padding: 0; list-style: none; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
 
-.notice { padding: 9px var(--gutter); background: var(--yellow); text-align: center; }
-.bar { position: sticky; top: 0; z-index: 5; }
-.top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 12px var(--gutter); background: #fff; }
+.top { position: sticky; top: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 12px var(--gutter); background: #fff; }
 .brand { font-size: 20px; line-height: 1.2; font-weight: 700; color: var(--ink); text-decoration: none; }
 nav { display: flex; gap: 28px; }
 nav a { padding: 11px 0; color: var(--ink); text-decoration: none; }
@@ -86,7 +84,6 @@ dialog button { position: absolute; width: 48px; height: 48px; padding: 0; borde
   .location iframe { height: 380px; }
 }
 @media (max-width: 640px) {
-  .notice { padding-block: 7px; font-size: 15px; line-height: 1.35; }
   .brand { font-size: 17px; }
   .btn { padding: 11px 16px; }
   .hero > img { height: 330px; }
