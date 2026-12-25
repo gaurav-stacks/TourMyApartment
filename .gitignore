@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
